@@ -1,0 +1,52 @@
+.container {
+    display: flex;
+    gap: 8px;
+}
+
+.btnGood,
+.btnNeutral,
+.btnBad,
+.btnReset {
+    cursor: pointer;
+    border: 1px solid #383535;
+    border-radius: 4px;
+    font-size: 20px;
+    width: 100px;
+    height: 100%;
+}
+
+.btnGood {
+    background-color: rgb(40, 240, 14);
+    color: #fff;
+}
+
+.btnGood:hover {
+    background-color: rgb(31, 104, 11);
+}
+
+.btnNeutral {
+    background-color: rgb(8, 175, 175);
+    color: #fff;
+}
+
+.btnNeutral:hover {
+    background-color: rgb(9, 43, 103);
+}
+
+.btnBad {
+    background-color: rgb(255, 0, 0);
+    color: #fff;
+}
+
+.btnBad:hover {
+    background-color: rgb(159, 6, 6);
+}
+
+.btnReset {
+    background-color: rgb(231, 184, 14);
+}
+
+.btnReset:hover {
+    background-color: rgb(227, 173, 24);
+    border: 4px solid #6b5408;
+}
